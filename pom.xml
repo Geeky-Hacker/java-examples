@@ -29,5 +29,6 @@
     <module>spring-data-jpa-dto-paging</module>
     <module>aot-method-profiles</module>
     <module>java-agent-evals-harness</module>
+    <module>quarkus-kafka-virtual-threads</module>
   </modules>
 </project>
