@@ -30,5 +30,6 @@
     <module>aot-method-profiles</module>
     <module>java-agent-evals-harness</module>
     <module>quarkus-kafka-virtual-threads</module>
+    <module>postgresql-wait-for-lsn</module>
   </modules>
 </project>
