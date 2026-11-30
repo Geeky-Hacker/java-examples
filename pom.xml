@@ -31,5 +31,6 @@
     <module>java-agent-evals-harness</module>
     <module>quarkus-kafka-virtual-threads</module>
     <module>postgresql-wait-for-lsn</module>
+    <module>jvm-memory-agent-diagnostics</module>
   </modules>
 </project>
