@@ -34,5 +34,6 @@
     <module>jvm-memory-agent-diagnostics</module>
     <module>mcp-scoped-api-access</module>
     <module>spring-boot-4-2-upgrade</module>
+    <module>jdk-aot-cache-portable-docker</module>
   </modules>
 </project>
