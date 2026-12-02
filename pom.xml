@@ -35,5 +35,6 @@
     <module>mcp-scoped-api-access</module>
     <module>spring-boot-4-2-upgrade</module>
     <module>jdk-aot-cache-portable-docker</module>
+    <module>quarkus-context-compaction-demo</module>
   </modules>
 </project>
