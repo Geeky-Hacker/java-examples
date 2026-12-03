@@ -36,5 +36,6 @@
     <module>spring-boot-4-2-upgrade</module>
     <module>jdk-aot-cache-portable-docker</module>
     <module>quarkus-context-compaction-demo</module>
+    <module>pqc-key-audit</module>
   </modules>
 </project>
