@@ -38,5 +38,6 @@
     <module>quarkus-context-compaction-demo</module>
     <module>pqc-key-audit</module>
     <module>spring-ai-session-api-migration</module>
+    <module>micronaut-named-retry-policies</module>
   </modules>
 </project>
