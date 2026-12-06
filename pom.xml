@@ -39,5 +39,6 @@
     <module>pqc-key-audit</module>
     <module>spring-ai-session-api-migration</module>
     <module>spring-ai-agent-type-safe-graph</module>
+    <module>spring-http-exchange-client</module>
   </modules>
 </project>
