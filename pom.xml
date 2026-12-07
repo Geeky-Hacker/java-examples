@@ -40,5 +40,6 @@
     <module>spring-ai-session-api-migration</module>
     <module>spring-ai-agent-type-safe-graph</module>
     <module>spring-http-exchange-client</module>
+    <module>virtual-threads-file-io</module>
   </modules>
 </project>
