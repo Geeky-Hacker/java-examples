@@ -41,5 +41,6 @@
     <module>spring-ai-agent-type-safe-graph</module>
     <module>spring-http-exchange-client</module>
     <module>jdk-28-feature-probe</module>
+    <module>virtual-threads-io-uring-reads</module>
   </modules>
 </project>
