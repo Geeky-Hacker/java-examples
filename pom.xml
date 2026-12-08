@@ -42,5 +42,6 @@
     <module>spring-http-exchange-client</module>
     <module>jdk-28-feature-probe</module>
     <module>virtual-threads-io-uring-reads</module>
+    <module>g1-default-container-check</module>
   </modules>
 </project>
