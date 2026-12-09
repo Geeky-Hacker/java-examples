@@ -43,5 +43,6 @@
     <module>jdk-28-feature-probe</module>
     <module>virtual-threads-io-uring-reads</module>
     <module>g1-default-container-check</module>
+    <module>mongodb-hibernate-extension</module>
   </modules>
 </project>
