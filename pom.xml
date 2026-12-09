@@ -44,5 +44,6 @@
     <module>virtual-threads-io-uring-reads</module>
     <module>g1-default-container-check</module>
     <module>mongodb-hibernate-extension</module>
+    <module>uuid-primary-key-benchmark</module>
   </modules>
 </project>
