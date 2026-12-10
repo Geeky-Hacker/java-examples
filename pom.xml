@@ -48,5 +48,6 @@
     <module>spring-kafka-share-consumers</module>
     <module>spring-tools-jmx-exposure</module>
     <module>ffm-native-call</module>
+    <module>spring-boot-namastack-outbox</module>
   </modules>
 </project>
