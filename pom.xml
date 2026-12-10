@@ -45,5 +45,6 @@
     <module>g1-default-container-check</module>
     <module>mongodb-hibernate-extension</module>
     <module>uuid-primary-key-benchmark</module>
+    <module>spring-kafka-share-consumers</module>
   </modules>
 </project>
