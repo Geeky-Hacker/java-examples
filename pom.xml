@@ -47,5 +47,6 @@
     <module>uuid-primary-key-benchmark</module>
     <module>spring-kafka-share-consumers</module>
     <module>spring-tools-jmx-exposure</module>
+    <module>ffm-native-call</module>
   </modules>
 </project>
