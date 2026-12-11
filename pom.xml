@@ -49,5 +49,6 @@
     <module>spring-tools-jmx-exposure</module>
     <module>ffm-native-call</module>
     <module>spring-boot-namastack-outbox</module>
+    <module>spring-vault-managed-secrets</module>
   </modules>
 </project>
