@@ -1,0 +1,10 @@
+spring:
+  sql:
+    init:
+      mode: always
+
+namastack:
+  outbox:
+    jdbc:
+      schema-initialization:
+        enabled: true
