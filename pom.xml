@@ -50,5 +50,6 @@
     <module>ffm-native-call</module>
     <module>spring-boot-namastack-outbox</module>
     <module>spring-vault-managed-secrets</module>
+    <module>langchain4j-tool-safety</module>
   </modules>
 </project>
