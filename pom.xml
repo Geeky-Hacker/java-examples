@@ -51,5 +51,6 @@
     <module>spring-boot-namastack-outbox</module>
     <module>spring-vault-managed-secrets</module>
     <module>langchain4j-tool-safety</module>
+    <module>gradle-build-audit</module>
   </modules>
 </project>
