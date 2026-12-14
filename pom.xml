@@ -52,5 +52,6 @@
     <module>spring-vault-managed-secrets</module>
     <module>langchain4j-tool-safety</module>
     <module>gradle-build-audit</module>
+    <module>zgc-startup-warmup</module>
   </modules>
 </project>
