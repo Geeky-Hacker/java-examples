@@ -53,5 +53,6 @@
     <module>langchain4j-tool-safety</module>
     <module>gradle-build-audit</module>
     <module>zgc-startup-warmup</module>
+    <module>spring-boot-4-otlp-observability</module>
   </modules>
 </project>
