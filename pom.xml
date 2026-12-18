@@ -55,5 +55,6 @@
     <module>zgc-startup-warmup</module>
     <module>spring-boot-4-otlp-observability</module>
     <module>quarkus-ambiguous-path-audit</module>
+    <module>micronaut-named-retry-policies</module>
   </modules>
 </project>
