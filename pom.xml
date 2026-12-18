@@ -56,5 +56,6 @@
     <module>spring-boot-4-otlp-observability</module>
     <module>quarkus-ambiguous-path-audit</module>
     <module>slopsquatting-maven-checker</module>
+    <module>vector-api-simd-benchmark</module>
   </modules>
 </project>
