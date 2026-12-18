@@ -57,5 +57,6 @@
     <module>quarkus-ambiguous-path-audit</module>
     <module>slopsquatting-maven-checker</module>
     <module>vector-api-simd-benchmark</module>
+    <module>spring-ldap-external-tls-auth</module>
   </modules>
 </project>
