@@ -1,0 +1,21 @@
+spring:
+  ai:
+    bedrock:
+      converse:
+        chat:
+          guardrail-id: gr-abc123
+          guardrail-version: "1"
+          guardrail-trace: enabled
+          guardrail-stream-processing-mode: sync
+    mcp:
+      client:
+        stdio:
+          connections:
+            files:
+              command: java
+              args:
+                - -jar
+                - files-mcp-server.jar
+              protocol: MODERN
+              client-scope: SHARED
+              listen: true
