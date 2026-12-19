@@ -58,5 +58,6 @@
     <module>slopsquatting-maven-checker</module>
     <module>vector-api-simd-benchmark</module>
     <module>spring-ldap-external-tls-auth</module>
+    <module>spring-binder-autogrow-guard</module>
   </modules>
 </project>
