@@ -60,5 +60,6 @@
     <module>spring-ldap-external-tls-auth</module>
     <module>spring-binder-autogrow-guard</module>
     <module>spring-ai-bedrock-guardrails-mcp-stdio</module>
+    <module>enhanced-hotswap-redefinition</module>
   </modules>
 </project>
