@@ -61,5 +61,6 @@
     <module>spring-binder-autogrow-guard</module>
     <module>spring-ai-bedrock-guardrails-mcp-stdio</module>
     <module>enhanced-hotswap-redefinition</module>
+    <module>claude-effort-levels</module>
   </modules>
 </project>
